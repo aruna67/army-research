@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>පර්යේෂණ ප්රශ්නාවලිය | Research Questionnaire</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Noto+Sans+Sinhala:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="bg-overlay"></div>
+    
+    <div class="container">
+        <header>
+            <h1>පර්යේෂණ ප්රශ්නාවලිය</h1>
+            <p class="subtitle">(Research Questionnaire)</p>
+            <p style="margin-top: 15px; font-size: 0.9rem; color: #ccc;">මාතෘකාව: ශ්රී ලංකා යුද්ධ හමුදා සාමාජිකයින්ගේ කාර්යක්ෂමතාවය සහ රාජකාරි ස්වභාවය පිළිබඳ විමර්ශනය.</p>
+            <p style="font-size: 0.8rem; color: #888; margin-top: 5px;">(මෙම ප්රශ්නාවලිය පර්යේෂණ කටයුතු සඳහා පමණක් භාවිත කරන අතර ඔබේ අනන්යතාවය රහසිගතව තබා ගනු ලැබේ.)</p>
+        </header>
+
+        <div class="progress-container">
+            <div id="progress"></div>
+        </div>
+
+        <form id="questionnaire-form">
+            <!-- Part I: Basic Info -->
+            <div class="card active" id="step-1">
+                <div class="section-title"><span>1</span> I කොටස: මූලික තොරතුරු</div>
+                
+                <div class="form-group">
+                    <label>නිලය (Rank):</label>
+                    <input type="text" name="rank" placeholder="ඔබේ නිලය ඇතුළත් කරන්න" required>
+                </div>
+                
+                <div class="form-group">
+                    <label>සේවා කාලය (Service Years):</label>
+                    <input type="number" name="service_years" placeholder="අවුරුදු ගණන" required>
+                </div>
+                
+                <div class="form-group">
+                    <label>බලකාය (Regiment):</label>
+                    <input type="text" name="regiment" placeholder="බලකායේ නම" required>
+                </div>
+                
+                <div class="form-group">
+                    <label>ඔබ සතු විශේෂ නිපුණතාවය/විෂය පථය:</label>
+                    <input type="text" name="skills" placeholder="උදා: පරිගණක, කාර්මික, ලිපිකරු, සටන්කාමී">
+                </div>
+
+                <div class="btn-group" style="justify-content: flex-end;">
+                    <button type="button" class="btn btn-primary next-btn">මීළඟට <i class="fas fa-arrow-right"></i></button>
+                </div>
+            </div>
+
+            <!-- Part II: Duty Nature -->
+            <div class="card" id="step-2">
+                <div class="section-title"><span>2</span> II කොටස: රාජකාරි ස්වභාවය සහ කාල කළමනාකරණය</div>
+                
+                <div class="form-group">
+                    <label>සාමාන්ය සේවා දිනකදී ඔබේ ප්රධාන වෘත්තීය රාජකාරිය සඳහා කොපමණ කාලයක් වැය කළ හැකිද?</label>
+                    <div class="options-group">
+                        <label class="option-item">
+                            <input type="radio" name="duty_time" value="100" required> සියලුම කාලය (100%)
+                        </label>
+                        <label class="option-item">
+                            <input type="radio" name="duty_time" value="75"> වැඩි කාලයක් (75%)
+                        </label>
+                        <label class="option-item">
+                            <input type="radio" name="duty_time" value="50"> අඩක් පමණ (50%)
+                        </label>
+                        <label class="option-item">
+                            <input type="radio" name="duty_time" value="25"> ඉතා අඩු කාලයක් (25% ට වඩා අඩු)
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>ඔබේ වෘත්තීය විෂය පථයට සෘජුවම සම්බන්ධ නොවන "පොදු රාජකාරි" (General Duties/Fatigue) සඳහා දිනකට කොපමණ කාලයක් වැය වෙනවාද?</label>
+                    <div class="options-group">
+                        <label class="option-item">
+                            <input type="radio" name="general_duty_time" value="<1" required> පැය 1 ට අඩු
+                        </label>
+                        <label class="option-item">
+                            <input type="radio" name="general_duty_time" value="1-3"> පැය 1 - 3 දක්වා
+                        </label>
+                        <label class="option-item">
+                            <input type="radio" name="general_duty_time" value="3-5"> පැය 3 - 5 දක්වා
+                        </label>
+                        <label class="option-item">
+                            <input type="radio" name="general_duty_time" value=">5"> පැය 5 ට වැඩි
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>"හමුදාවේ හැමෝම හැමදේම කළ යුතුයි" (Generalized Tasking) යන මතය ඔබ අනුමත කරනවාද?</label>
+                    <div class="options-group">
+                        <label class="option-item">
+                            <input type="radio" name="opinion_generalized" value="full" required> සම්පූර්ණයෙන් එකඟයි
+                        </label>
+                        <label class="option-item">
+                            <input type="radio" name="opinion_generalized" value="some"> යම් දුරකට එකඟයි
+                        </label>
+                        <label class="option-item">
+                            <input type="radio" name="opinion_generalized" value="none"> එකඟ නොවේ
+                        </label>
+                    </div>
+                </div>
+
+                <div class="btn-group">
+                    <button type="button" class="btn btn-secondary prev-btn"><i class="fas fa-arrow-left"></i> පසුපසට</button>
+                    <button type="button" class="btn btn-primary next-btn">මීළඟට <i class="fas fa-arrow-right"></i></button>
+                </div>
+            </div>
+
+            <!-- Part III: Efficiency -->
+            <div class="card" id="step-3">
+                <div class="section-title"><span>3</span> III කොටස: කාර්යක්ෂමතාවය සහ මානසික තෘප්තිය</div>
+                
+                <div class="form-group">
+                    <label>එක් දිනක් තුළ විවිධ වර්ගයේ රාජකාරි රාශියක නිරත වීම ඔබේ ප්රධාන රාජකාරියේ ගුණාත්මක භාවයට බලපානවාද?</label>
+                    <div class="options-group">
+                        <label class="option-item">
+                            <input type="radio" name="multi_task_impact" value="bad" required> ඔව්, ගුණාත්මකභාවය අඩු වේ.
+                        </label>
+                        <label class="option-item">
+                            <input type="radio" name="multi_task_impact" value="none"> නැත, එයින් බලපෑමක් නැත.
+                        </label>
+                        <label class="option-item">
+                            <input type="radio" name="multi_task_impact" value="good"> විවිධ අත්දැකීම් ලැබෙන නිසා එය හොඳය.
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>ඔබේ විශේෂඥ දැනුම සහිත ක්ෂේත්රයේ පමණක් රාජකාරි කිරීමට අවස්ථාව ලැබෙන්නේ නම්, ඔබේ කාර්යක්ෂමතාවය දැනට වඩා වැඩි කළ හැකිද?</label>
+                    <div class="options-group">
+                        <label class="option-item">
+                            <input type="radio" name="efficiency_boost" value="high" required> ඔව්, විශාල ලෙස වැඩි කළ හැක.
+                        </label>
+                        <label class="option-item">
+                            <input type="radio" name="efficiency_boost" value="some"> ඔව්, යම් ප්රමාණයකට වැඩි කළ හැක.
+                        </label>
+                        <label class="option-item">
+                            <input type="radio" name="efficiency_boost" value="current"> දැනට පවතින තත්ත්වය ප්රමාණවත්ය.
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>වැඩිපුර පොදු රාජකාරිවල (General Duties) යෙදීම නිසා ඔබ වෘත්තීයමය වශයෙන් කළකිරීමට පත්වන අවස්ථා තිබේද?</label>
+                    <div class="options-group">
+                        <label class="option-item">
+                            <input type="radio" name="frustration" value="often" required> නිතරම
+                        </label>
+                        <label class="option-item">
+                            <input type="radio" name="frustration" value="sometimes"> සමහර විට
+                        </label>
+                        <label class="option-item">
+                            <input type="radio" name="frustration" value="never"> කිසිසේත්ම නැත
+                        </label>
+                    </div>
+                </div>
+
+                <div class="btn-group">
+                    <button type="button" class="btn btn-secondary prev-btn"><i class="fas fa-arrow-left"></i> පසුපසට</button>
+                    <button type="button" class="btn btn-primary next-btn">මීළඟට <i class="fas fa-arrow-right"></i></button>
+                </div>
+            </div>
+
+            <!-- Part IV: Open Opinion -->
+            <div class="card" id="step-4">
+                <div class="section-title"><span>4</span> IV කොටස: විවෘත අදහස්</div>
+                
+                <div class="form-group">
+                    <label>හමුදාව තුළ පුද්ගල කාර්යක්ෂමතාවය වැඩි දියුණු කිරීම සඳහා රාජකාරි බෙදා දිය යුතු ආකාරය පිළිබඳ ඔබේ යෝජනාව කුමක්ද?</label>
+                    <textarea name="suggestions" rows="6" placeholder="ඔබේ අදහස් මෙහි සටහන් කරන්න..."></textarea>
+                </div>
+
+                <div class="btn-group">
+                    <button type="button" class="btn btn-secondary prev-btn"><i class="fas fa-arrow-left"></i> පසුපසට</button>
+                    <button type="submit" class="btn btn-primary" style="background: var(--accent); color: #000;">අවසන් කරන්න <i class="fas fa-check"></i></button>
+                </div>
+            </div>
+        </form>
+
+        <div id="success-message">
+            <i class="fas fa-circle-check"></i>
+            <h2>ස්තූතියි!</h2>
+            <p>ඔබේ පිළිතුරු සාර්ථකව යොමු කරන ලදී.</p>
+            <button class="btn btn-secondary" onclick="location.reload()" style="margin-top: 20px;">නැවත අරඹන්න</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
